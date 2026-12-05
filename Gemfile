@@ -10,3 +10,8 @@ gem 'html-proofer'
 gem 'tzinfo'
 gem 'tzinfo-data'
 gem "jekyll-sass-converter", "~> 2.0"
+
+# stdlib changes since Ruby 3.4
+gem "csv"
+gem "base64"
+gem "bigdecimal"
